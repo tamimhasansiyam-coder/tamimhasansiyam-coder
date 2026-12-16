@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="150" viewBox="0 0 420 150" role="img" aria-labelledby="title desc">
+<title id="title">Tamim Hasan monogram</title><desc id="desc">A geometric TH monogram in cyan and violet on a dark field.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#63E6DB"/><stop offset="1" stop-color="#8B7CFF"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect x="2" y="2" width="416" height="146" rx="22" fill="#090D1B" stroke="#25304A"/>
+<path d="M52 42H146M99 42V112M173 42H267M220 42V112M173 77H252" fill="none" stroke="url(#g)" stroke-width="12" stroke-linecap="square" stroke-linejoin="round" filter="url(#glow)"/>
+<path d="M292 48H369M292 75H350M292 102H369" stroke="#34415E" stroke-width="3" stroke-linecap="round"/>
+<circle cx="379" cy="102" r="5" fill="#63E6DB"/>
+</svg>
