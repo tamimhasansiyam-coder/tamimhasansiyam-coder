@@ -27,6 +27,54 @@ I'm interested in the intersection of **software, science, and philosophy**. I b
 - Studying philosophy of technology and human autonomy.
 - Learning through experiments, iteration, and open-source work.
 
+
+## 01 / Personal Signature
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/tamimhasansiyam-coder/tamimhasansiyam-coder/main/assets/tamim-mark.svg" width="420" alt="Custom TH monogram signature"/>
+  <br/>
+  <sub>A small visual mark for a curious mind that likes to build.</sub>
+</div>
+
+## 02 / Terminal — About Me
+
+<div align="center">
+  <table>
+    <tr><td><code>tamim@workspace</code></td><td><code>~/identity</code></td><td><code>zsh</code></td></tr>
+    <tr><td colspan="3"><pre>
+$ whoami
+Tamim Hasan — independent learner & builder
+
+$ interests --list
+software · artificial intelligence · bioinformatics
+philosophy of technology · human autonomy
+
+$ approach
+question → explore → prototype → improve
+
+$ current-mode
+learning / experimenting / building
+    </pre></td></tr>
+  </table>
+</div>
+
+## 03 / Developer Journey
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center"><b>01</b><br/>QUESTION</td>
+      <td align="center">→</td>
+      <td align="center"><b>02</b><br/>EXPLORE</td>
+      <td align="center">→</td>
+      <td align="center"><b>03</b><br/>BUILD</td>
+      <td align="center">→</td>
+      <td align="center"><b>04</b><br/>REFINE</td>
+    </tr>
+  </table>
+  <sub>Not a finish line — a repeatable way of learning through making.</sub>
+</div>
+
 ##  Toolkit
 
 <div align="center">
