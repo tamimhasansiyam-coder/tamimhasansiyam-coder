@@ -1,4 +1,4 @@
-![Tamim Hasan — Software, Research & Technology](./assets/profile-banner.svg)
+![Tamim Hasan — Software, Research & Technology](https://raw.githubusercontent.com/tamimhasansiyam-coder/tamimhasansiyam-coder/main/assets/profile-banner.svg)
 
 # Tamim Hasan
 
