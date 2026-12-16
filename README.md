@@ -1,21 +1,21 @@
-![Tamim Hasan — Student Developer | Research & Technology](./assets/profile-banner.svg)
+![Tamim Hasan — Software, Research & Technology](./assets/profile-banner.svg)
 
 # Tamim Hasan
 
-### Student Developer · Research & Technology
+### Software · Research · Technology
 
-I explore technology, build practical software, and learn by turning ideas into working projects.
+Exploring ideas. Building solutions. Connecting disciplines.
 
-My interests sit across software development, bioinformatics, artificial intelligence, and philosophy.
+I work across software development and independent learning, with a curiosity for the connections between computation, biology, artificial intelligence, and philosophy.
 
 ---
 
 ## About Me
 
-- Exploring software development through hands-on projects.
+- Exploring software development through practical projects.
 - Building Python-based tools and web application concepts.
 - Interested in the intersection of biology, computation, and AI.
-- Curious about philosophical questions around technology and human autonomy.
+- Curious about philosophical questions surrounding technology and human autonomy.
 
 ## Technologies I've Worked With
 
@@ -53,4 +53,4 @@ An academic portal project exploring attendance management, notices, study mater
 
 ---
 
-<sub>Build thoughtfully. Explore deeply. Keep learning.</sub>
+<sub>Explore deeply. Build thoughtfully. Keep learning.</sub>
