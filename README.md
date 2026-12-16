@@ -28,15 +28,7 @@ I'm interested in the intersection of **software, science, and philosophy**. I b
 - Learning through experiments, iteration, and open-source work.
 
 
-## 01 / Personal Signature
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/tamimhasansiyam-coder/tamimhasansiyam-coder/main/assets/tamim-mark.svg" width="420" alt="Custom TH monogram signature"/>
-  <br/>
-  <sub>A small visual mark for a curious mind that likes to build.</sub>
-</div>
-
-## 02 / Terminal — About Me
+## Terminal — About Me
 
 <div align="center">
   <table>
