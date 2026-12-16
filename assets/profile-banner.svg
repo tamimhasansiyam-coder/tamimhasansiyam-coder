@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Tamim Hasan — Student Developer and Research &amp; Technology</title>
+  <desc id="desc">A dark navy banner with cyan accents, abstract orbital lines, and a clean typographic identity.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080f20"/>
+      <stop offset="0.55" stop-color="#101d35"/>
+      <stop offset="1" stop-color="#071321"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#35d5ff"/>
+      <stop offset="1" stop-color="#8b9dff"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#1c9fc9" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#1c9fc9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="320" rx="22" fill="url(#bg)"/>
+  <circle cx="1030" cy="130" r="245" fill="url(#glow)"/>
+  <g fill="none" stroke="#55c9ef" stroke-opacity=".22">
+    <circle cx="1010" cy="160" r="95"/>
+    <circle cx="1010" cy="160" r="145"/>
+    <ellipse cx="1010" cy="160" rx="220" ry="72" transform="rotate(-28 1010 160)"/>
+    <path d="M820 280 1130 22M870 320 1180 62"/>
+  </g>
+  <g fill="#63d9ff">
+    <circle cx="1010" cy="15" r="4"/>
+    <circle cx="1155" cy="160" r="4"/>
+    <circle cx="916" cy="239" r="3"/>
+  </g>
+  <path d="M76 76h54" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+  <text x="76" y="145" fill="#f4f8ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="54" font-weight="700" letter-spacing="-.8">TAMIM HASAN</text>
+  <text x="79" y="190" fill="#8ddfff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="600" letter-spacing="2.2">STUDENT DEVELOPER</text>
+  <text x="79" y="232" fill="#b7c6dc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" letter-spacing=".5">RESEARCH  /  TECHNOLOGY  /  IDEAS</text>
+  <text x="79" y="278" fill="#6e829f" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" letter-spacing="2">BUILD • EXPLORE • LEARN</text>
+  <rect x="76" y="294" width="220" height="3" rx="2" fill="url(#accent)" opacity=".9"/>
+</svg>
